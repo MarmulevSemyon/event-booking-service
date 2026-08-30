@@ -14,12 +14,12 @@ import (
 	"github.com/wb-go/wbf/dbpg"
 	"github.com/wb-go/wbf/logger"
 
-	"eventBooker/internal/config"
-	"eventBooker/internal/handler"
-	"eventBooker/internal/repository"
-	"eventBooker/internal/router"
-	"eventBooker/internal/scheduler"
-	"eventBooker/internal/service"
+	"github.com/MarmulevSemyon/event-booking-service/internal/config"
+	"github.com/MarmulevSemyon/event-booking-service/internal/handler"
+	"github.com/MarmulevSemyon/event-booking-service/internal/repository"
+	"github.com/MarmulevSemyon/event-booking-service/internal/router"
+	"github.com/MarmulevSemyon/event-booking-service/internal/scheduler"
+	"github.com/MarmulevSemyon/event-booking-service/internal/service"
 )
 
 const migrationsDir = "migrations"

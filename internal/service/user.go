@@ -3,7 +3,7 @@ package service
 import (
 	"context"
 
-	"eventBooker/internal/domain"
+	"github.com/MarmulevSemyon/event-booking-service/internal/domain"
 )
 
 // UserRepo описывает методы репозитория пользователей, используемые сервисом.

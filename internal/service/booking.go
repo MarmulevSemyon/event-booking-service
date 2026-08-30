@@ -7,7 +7,7 @@ import (
 	"github.com/google/uuid"
 	"github.com/wb-go/wbf/logger"
 
-	"eventBooker/internal/domain"
+	"github.com/MarmulevSemyon/event-booking-service/internal/domain"
 )
 
 // BookingRepo описывает методы репозитория бронирований, используемые сервисом.

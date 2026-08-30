@@ -11,7 +11,7 @@ import (
 	"github.com/wb-go/wbf/dbpg"
 	"github.com/wb-go/wbf/retry"
 
-	"eventBooker/internal/domain"
+	"github.com/MarmulevSemyon/event-booking-service/internal/domain"
 )
 
 // EventRepository предоставляет методы работы с мероприятиями в базе данных.

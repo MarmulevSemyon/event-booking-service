@@ -8,7 +8,7 @@ import (
 	"github.com/google/uuid"
 	"github.com/wb-go/wbf/ginext"
 
-	"eventBooker/internal/domain"
+	"github.com/MarmulevSemyon/event-booking-service/internal/domain"
 )
 
 // EventService описывает методы сервиса мероприятий, используемые обработчиками HTTP-запросов.

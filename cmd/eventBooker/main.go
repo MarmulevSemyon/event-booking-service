@@ -3,8 +3,8 @@ package main
 import (
 	"log"
 
-	"eventBooker/internal/app"
-	"eventBooker/internal/config"
+	"github.com/MarmulevSemyon/event-booking-service/internal/app"
+	"github.com/MarmulevSemyon/event-booking-service/internal/config"
 )
 
 func main() {

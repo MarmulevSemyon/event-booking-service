@@ -6,7 +6,7 @@ import (
 
 	"github.com/wb-go/wbf/logger"
 
-	"eventBooker/internal/domain"
+	"github.com/MarmulevSemyon/event-booking-service/internal/domain"
 )
 
 // BookingCanceller описывает сервис, умеющий отменять просроченные бронирования.
